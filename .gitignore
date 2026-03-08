@@ -1,0 +1,36 @@
+# Build directories
+build/
+build-*/
+out/
+_build/
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+CTestTestfile.cmake
+Testing/
+*.cmake
+!cmake/libpromConfig.cmake.in
+
+# Compiled objects and binaries
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compilation databases
+compile_commands.json
