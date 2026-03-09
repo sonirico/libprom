@@ -67,12 +67,6 @@ int prom_http_start(prom_registry *r, int port)
     if (!r) return -1;
     s_registry = r;
 
-    /* MHD_USE_INTERNAL_SELECT_THREAD was renamed to
-     * MHD_USE_INTERNAL_POLLING_THREAD in libmicrohttpd >= 0.9.53.
-     * Fall back gracefully for older versions. */
-#ifndef MHD_USE_INTERNAL_POLLING_THREAD
-#define MHD_USE_INTERNAL_POLLING_THREAD MHD_USE_INTERNAL_SELECT_THREAD
-#endif
     s_daemon = MHD_start_daemon(
         MHD_USE_INTERNAL_POLLING_THREAD,
         (uint16_t)port,
